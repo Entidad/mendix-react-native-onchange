@@ -1,0 +1,57 @@
+import{Component/*,createElement*/}from"react";
+export class OnChange extends Component{
+	constructor(props){
+		super(props);
+	}
+	componentDidMount(){
+		if(
+			this.props.onStartAction
+		){
+			if(
+				this.props.onStartAction.canExecute&&
+				this.props.onStartAction.isAuthorized&&
+				!(
+					this.props.onStartAction.isExecuting&&
+					this.props.onStartAction.disabledDuringExecution
+				)
+			){
+				this.props.onStartAction.execute();
+			}
+		}
+	}
+	componentDidUpdate(prvprops,prvstate){
+		if(
+			this.props.onChangeAction
+		){
+			if(
+				this.props.onChangeAction.canExecute&&
+				this.props.onChangeAction.isAuthorized&&
+				!(
+					this.props.onChangeAction.isExecuting&&
+					this.props.onChangeAction.disabledDuringExecution
+				)
+			){
+				this.props.onChangeAction.execute();
+			}
+		}
+	}
+	componentWillUnmount(){
+		if(
+			this.props.onStopAction
+		){
+			if(
+				this.props.onStopAction.canExecute&&
+				this.props.onStopAction.isAuthorized&&
+				!(
+					this.props.onStopAction.isExecuting&&
+					this.props.onStopAction.disabledDuringExecution
+				)
+			){
+				this.props.onStopAction.execute();
+			}
+		}
+	}
+	render(){
+		return null;
+	}
+}
