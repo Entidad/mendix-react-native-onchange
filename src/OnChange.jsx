@@ -1,10 +1,18 @@
 import{Component/*,createElement*/}from"react";
+import{AppState}from"react-native"//todo
 export class OnChange extends Component{
 	constructor(props){
 		super(props);
 		this.cnam="OnChangeWidget";
 		this.log(`constructor:beg`);
 		this.hasExecutedOnStart=false;
+		this.onAppStateChangeHandler=this.onAppStateChange.bind(this);		//from original mendix widget
+		//this.onConnectionChangeHandler=this.onConnectionChange.bind(this);	//from original mendix widget
+		this.appState=AppState.currentState;					//from original mendix widget
+		this.lastOnResume=Date.now();						//from original mendix widget
+		this.lastOnOnline=0;							//from original mendix widget
+		this.lastOnOffline=0;							//from original mendix widget
+		this.onLoadTriggered=!1;						//from original mendix widget
 		this.log(`constructor:end`);
 
 	}
@@ -12,7 +20,8 @@ export class OnChange extends Component{
 		if(!this.props.debugon)return;
 		console.info(`${this.cnam}:${v}`);
 	}
-
+	onAppStateChange(nextAppState){
+	}
 	componentDidMount(){
 		this.log(`componentDidMount:start`);
 		this.log(`componentDidMount:end`);
