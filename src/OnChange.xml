@@ -15,19 +15,16 @@
 	<properties>
 		<propertyGroup caption="General">
 			<property key="onStartAction" type="action" required="false">
-				<caption>On start action</caption>
-				<category>Behavior</category>
-				<description/>
+				<caption>On start</caption>
+				<description>On change action</description>
 			</property>
 			<property key="onChangeAction" type="action" required="false">
-				<caption>On change action</caption>
-				<category>Behavior</category>
-				<description/>
+				<caption>On change</caption>
+				<description>On change action</description>
 			</property>
 			<property key="onCloseAction" type="action" required="false">
-				<caption>On close action</caption>
-				<category>Behavior</category>
-				<description/>
+				<caption>On close</caption>
+				<description>On close action</description>
 			</property>
 		</propertyGroup>
 	</properties>
