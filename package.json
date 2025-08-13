@@ -1,16 +1,16 @@
 {
   "name": "onchange",
   "widgetName": "OnChange",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "description": "Mendix React Native OnChange Helper Widget",
-  "copyright": "GPL",
+  "copyright": "©Entidad 2021-2025. All Rights Reserved.",
   "author": "Ockert van Schalkwyk",
   "engines": {
-    "node": ">=16"
+    "node": ">=20"
   },
-  "license": "GPL",
+  "license": "Apache-2.0",
   "config": {
-    "projectPath": "/mnt/c/mendix/Aries-SDK-main"
+    "projectPath": "./test/"
   },
   "packagePath": "entidad.io.native",
   "scripts": {
@@ -22,9 +22,6 @@
     "release": "pluggable-widgets-tools release:native"
   },
   "devDependencies": {
-    "@mendix/pluggable-widgets-tools": "^9.18.0"
-  },
-  "dependencies": {
-
+    "@mendix/pluggable-widgets-tools": "^10.12.1"
   }
 }
